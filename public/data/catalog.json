@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-02T16:32:55.299Z",
+  "lastSynced": "2026-12-03T20:50:21.249Z",
   "programs": [
     {
       "id": "nih-sbir-omnibus",
@@ -31,8 +31,8 @@
       "firstSeen": "2026-05-12",
       "source": "curated",
       "deadlineConfidence": "verified",
-      "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "nih-sttr",
@@ -62,7 +62,7 @@
       "source": "curated",
       "deadlineConfidence": "verified",
       "linkStatus": "ok",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "nsf-sbir",
@@ -92,7 +92,7 @@
       "source": "curated",
       "deadlineConfidence": "estimated",
       "linkStatus": "ok",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "arpa-h-open-baa",
@@ -121,7 +121,7 @@
       "firstSeen": "2026-07-30",
       "source": "curated",
       "linkStatus": "broken",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "aasm-foundation",
@@ -150,7 +150,7 @@
       "source": "curated",
       "deadlineConfidence": "estimated",
       "linkStatus": "ok",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "yc",
@@ -181,7 +181,7 @@
       "firstSeen": "2026-05-12",
       "source": "curated",
       "linkStatus": "ok",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "rock-health",
@@ -211,7 +211,7 @@
       "firstSeen": "2026-05-20",
       "source": "curated",
       "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "sosv-hax",
@@ -241,7 +241,7 @@
       "firstSeen": "2026-06-15",
       "source": "curated",
       "linkStatus": "ok",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "techstars-la-health",
@@ -273,7 +273,7 @@
       "source": "curated",
       "deadlineConfidence": "estimated",
       "linkStatus": "ok",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "a16z-bio-health",
@@ -304,7 +304,7 @@
       "firstSeen": "2026-06-20",
       "source": "curated",
       "linkStatus": "ok",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "tw-sbir",
@@ -338,7 +338,7 @@
       "source": "curated",
       "deadlineConfidence": "estimated",
       "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "nstc-fiti",
@@ -368,7 +368,7 @@
       "source": "curated",
       "deadlineConfidence": "estimated",
       "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "tw-aplus",
@@ -398,7 +398,7 @@
       "firstSeen": "2026-06-10",
       "source": "curated",
       "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "tw-siir",
@@ -428,7 +428,7 @@
       "source": "curated",
       "deadlineConfidence": "estimated",
       "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "tta",
@@ -460,7 +460,7 @@
       "source": "curated",
       "deadlineConfidence": "estimated",
       "linkStatus": "ok",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "tss",
@@ -489,7 +489,7 @@
       "firstSeen": "2026-05-12",
       "source": "curated",
       "linkStatus": "ok",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "appworks",
@@ -523,7 +523,7 @@
       "source": "curated",
       "deadlineConfidence": "estimated",
       "linkStatus": "ok",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "hspectrum",
@@ -557,7 +557,7 @@
       "source": "curated",
       "deadlineConfidence": "estimated",
       "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "taiwania",
@@ -590,7 +590,7 @@
       "firstSeen": "2026-07-05",
       "source": "curated",
       "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "gg-PAR-24-330",
@@ -612,8 +612,8 @@
       "url": "https://www.grants.gov/search-results-detail/357572",
       "source": "grants.gov",
       "firstSeen": "2026-08-07",
-      "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "gg-FOR-CA-25-086",
@@ -635,8 +635,8 @@
       "url": "https://www.grants.gov/search-results-detail/359726",
       "source": "grants.gov",
       "firstSeen": "2026-08-07",
-      "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "gg-TEMP-30794",
@@ -658,8 +658,8 @@
       "url": "https://www.grants.gov/search-results-detail/358912",
       "source": "grants.gov",
       "firstSeen": "2026-08-07",
-      "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "gg-HHS-2027-ACL-NIDILRR-BISA-0308",
@@ -681,8 +681,8 @@
       "url": "https://www.grants.gov/search-results-detail/363966",
       "source": "grants.gov",
       "firstSeen": "2026-09-25",
-      "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "gg-HHS-2027-ACL-NIDILRR-BISB-0309",
@@ -704,8 +704,8 @@
       "url": "https://www.grants.gov/search-results-detail/363967",
       "source": "grants.gov",
       "firstSeen": "2026-09-25",
-      "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "gg-PA-27-101",
@@ -727,8 +727,8 @@
       "url": "https://www.grants.gov/search-results-detail/359758",
       "source": "grants.gov",
       "firstSeen": "2026-08-07",
-      "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "gg-PAR-27-098",
@@ -750,8 +750,8 @@
       "url": "https://www.grants.gov/search-results-detail/359669",
       "source": "grants.gov",
       "firstSeen": "2026-08-07",
-      "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "gg-FOR-CA-25-087",
@@ -773,8 +773,8 @@
       "url": "https://www.grants.gov/search-results-detail/359724",
       "source": "grants.gov",
       "firstSeen": "2026-08-07",
-      "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "gg-PAR-27-039",
@@ -782,11 +782,11 @@
       "region": "US",
       "name": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional) (PAR-27-039)",
       "org": "National Institutes of Health",
-      "description": "Forecasted opportunity. Auto-captured from Grants.gov — open the official page for the full synopsis.",
+      "description": "This Notice of Funding Opportunity (NOFO) supports small business concerns (SBCs) in employing and developing early-career scientists as entrepreneurial Program Directors/Principal Investigators (PDs/PIs). In addition to supporting research and development efforts at the SBC, the award supports e…",
       "amount": {
         "currency": "USD"
       },
-      "deadlineNote": "Forecasted — dates may change",
+      "deadline": "2029-09-05",
       "dilutive": false,
       "equityNote": "Non-dilutive federal grant",
       "focus": [
@@ -796,8 +796,8 @@
       "url": "https://www.grants.gov/search-results-detail/362576",
       "source": "grants.gov",
       "firstSeen": "2026-08-07",
-      "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "gg-PA-27-102",
@@ -819,8 +819,31 @@
       "url": "https://www.grants.gov/search-results-detail/359757",
       "source": "grants.gov",
       "firstSeen": "2026-08-07",
-      "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "gg-PAR-27-040",
+      "kind": "grant",
+      "region": "US",
+      "name": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional) (PAR-27-040)",
+      "org": "National Institutes of Health",
+      "description": "This Notice of Funding Opportunity (NOFO) supports small business concerns (SBCs) in employing and developing early-career scientists as entrepreneurial Program Directors/Principal Investigators (PDs/PIs). In addition to supporting research and development efforts at the SBC, the award supports e…",
+      "amount": {
+        "currency": "USD"
+      },
+      "deadline": "2029-09-05",
+      "dilutive": false,
+      "equityNote": "Non-dilutive federal grant",
+      "focus": [
+        "auto-discovered",
+        "small business eligible"
+      ],
+      "url": "https://www.grants.gov/search-results-detail/362577",
+      "source": "grants.gov",
+      "firstSeen": "2026-12-03",
+      "linkStatus": "ok",
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "tw-ann-1jrccto",
@@ -843,7 +866,7 @@
       "source": "smes.moea.gov.tw",
       "firstSeen": "2026-11-03",
       "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "tw-ann-1up8e7n",
@@ -866,7 +889,7 @@
       "source": "smes.moea.gov.tw",
       "firstSeen": "2026-11-03",
       "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     },
     {
       "id": "tw-ann-1up8e1n",
@@ -888,7 +911,7 @@
       "source": "smes.moea.gov.tw",
       "firstSeen": "2026-10-14",
       "linkStatus": "unverified",
-      "linkCheckedAt": "2026-12-02"
+      "linkCheckedAt": "2026-12-03"
     }
   ]
 }
